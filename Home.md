@@ -1,5 +1,18 @@
 Welcome to the Helios-NG wiki!
 
-This Wiki should give you all the info to get started with helping to revive this vintage but promising OS.
+To get an in depth understanding what Helios is, can and could do, [here's the documentation](https://dl.dropboxusercontent.com/u/8544320/Helios_Manual.pdf) (PDF, 636 Pages!)
 
-To get an idea what Helios is, can and could do, [here's the documentation](https://dl.dropboxusercontent.com/u/8544320/Helios_Manual.pdf) (636 Pages!)
+The projects home is at [www.geekdot.com](http://www.geekdot.com/helios-ng.html) which also provides some background about [Transputers](http://www.geekdot.com/transputer.html), the natural habitat of Helios.
+
+### Short version
+This project is about reviving the UNIX-like OS for parallel computers called Helios, once created by a company called Perihelion, founded by Tim King.
+Helios mainly ran on INMOS Transputers but was also ported to Texas Instruments TMS320C40 DSPs and the (early) ARM CPU Family.
+
+### Long version
+As you might have heard/read, Transputers and their 'primary OS' Helios (I don't count OCCAM as an OS) are one of my main pet-projects. 
+The sources of Helios we available in the Web for quite some times.
+Like most serious developments back in those days (1988-91) were made on serious systems, namely SUN boxes. To compile such 'vintage code' today, it's wise to start with a similar 'vintage setup', i.e. same platform, not too-recent OS and a compiler suite suiting the era.
+
+Before you ask: Yes, I got the permission from Tim King himself to "do whatever I like with the Helios sources" - **so we're perfectly legal here**, there wasn't any other company after Perihelion having rights attached to Helios. 
+
+Therefore I'll proudly put Helios into open source under GPLv3 license.
