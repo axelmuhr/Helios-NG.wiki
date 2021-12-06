@@ -1,6 +1,6 @@
 Welcome to the Helios-NG wiki!
 
-To get an in depth understanding what Helios is, can and could do, have a look at the [Wikipedia article](http://en.wikipedia.org/wiki/HeliOS) and if that's not enough: [here's the full documentation](https://dl.dropboxusercontent.com/u/8544320/Helios_Manual.pdf) (PDF, 636 Pages!)
+To get an in depth understanding what Helios is, can and could do, have a look at the [Wikipedia article](http://en.wikipedia.org/wiki/HeliOS) and if that's not enough: [here's the full documentation](http://www.transputer.net/hbooks/techref/hbk.pdf) (PDF, 636 Pages!)
 
 The projects home is at [www.geekdot.com](http://www.geekdot.com/helios-ng.html) which also provides some background about [Transputers](http://www.geekdot.com/transputer.html), the natural habitat of Helios.
 
